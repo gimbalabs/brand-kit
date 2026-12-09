@@ -1,0 +1,38 @@
+:root {
+  /* Official Gimbalabs Founding Primary Colours (GIL_Colour Range_Fin01) */
+  --gl-teal: #00DCC8;              /* gimbalabs turquoise L · RGB 0/220/200 · PMS 3262 C/U (dark backgrounds) */
+  --gl-turquoise-l: #00DCC8;
+  --gl-turquoise-d: #00C3B4;       /* gimbalabs turquoise D · RGB 0/195/180 · PMS 3272 C/U (light-ground marks) */
+  --gl-teal-deep: #007A6E;         /* WCAG 2.1 AA small text/link companion: 5.24:1 on #FFFFFF, 4.88:1 on #F8F7F2 */
+  --gl-dark-blue: #001E64;         /* gimbalabs dark-blue · RGB 0/30/100 · PMS 2757 C / 2758 U */
+  --gl-midnight-navy: #001E64;     /* Alias to official gimbalabs dark-blue */
+  --gl-white: #FFFFFF;             /* gimbalabs white · RGB 255/255/255 */
+
+  /* Official Gimbalabs Founding Secondary & Gradient Colours (GIL_Colour Range_Fin01) */
+  --gl-violett: #9600FF;           /* gimbalabs violett · RGB 150/0/255 · PMS 266 C/U */
+  --gl-blue: #0000FF;              /* gimbalabs blue · RGB 0/0/255 · PMS Blue 072 C/U */
+  --gl-dark-violett: #500064;      /* gimbalabs dark-violett · RGB 80/0/100 · PMS 2617 C / 2627 U */
+  --gl-gradient-spectrum: linear-gradient(125deg, #9600FF 0%, #00DCC8 50%, #0000FF 100%);
+  --gl-gradient-nocturnal: linear-gradient(135deg, #500064 0%, #001E64 100%);
+
+  /* Web & Editorial UI Surfaces */
+  --gl-abyss-navy: #070E2B;        /* Deepest web hero canvas */
+  --gl-cobalt-grid: #032A79;       /* Structural honeycomb blue */
+  --gl-lattice-cyan: #69C6C7;      /* Honeycomb lattice highlight */
+  --gl-editorial-paper: #F8F7F2;   /* Warm editorial surface (gimbalabs.com/blog) */
+  --gl-slate-ink: #0F172A;         /* Primary body ink on paper */
+  --gl-slate-muted: #475569;       /* Secondary copy on paper */
+  --gl-amber-glow: #FBBF24;        /* Sub-program / Open Spaces callout on dark */
+  --gl-amber-ink: #B45309;         /* Callout accent on paper */
+
+  /* Official Typography Pairing (Cera Pro Default + Geist & Geist Mono SIL OFL Companions) */
+  --gl-font-display: 'Cera Pro', 'Geist', system-ui, -apple-system, sans-serif;
+  --gl-font-sans: 'Cera Pro', 'Geist', system-ui, -apple-system, sans-serif;
+  --gl-font-body: 'Geist', 'Cera Pro', system-ui, -apple-system, sans-serif;
+  --gl-font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing & Radius */
+  --gl-radius-sm: 6px;
+  --gl-radius-md: 10px;
+  --gl-radius-lg: 16px;
+}

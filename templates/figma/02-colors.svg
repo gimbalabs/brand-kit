@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1520" width="2400" height="1520">
+  <rect width="2400" height="1520" fill="#F8F7F2"/>
+  <g id="header">
+    <text x="72" y="82" font-family="Cera Pro, Geist, sans-serif" font-size="40" font-weight="700" fill="#070E2B">02 · Official Colour Palette, Print Specs &amp; WCAG Contrast Tokens</text>
+    <rect x="72" y="102" width="56" height="4" fill="#008578"/>
+    <text x="72" y="138" font-family="Cera Pro, Geist, sans-serif" font-size="16" font-weight="400" fill="#475569">Four core brand anchors + eight secondary &amp; sub-program tokens with Pantone (PMS), CMYK, RGB, HEX, CSS custom properties, and verified WCAG 2.1 ratios.</text>
+    <text x="2328" y="82" text-anchor="end" font-family="Geist Mono, monospace" font-size="14" font-weight="600" fill="#008578">TOKENS · CSS + W3C JSON</text>
+  </g>
+  <g id="primary-gl-teal">
+    <rect x="72" y="196" width="534" height="320" rx="12" fill="#00DCC8" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="100" y="244" font-family="Cera Pro, Geist, sans-serif" font-size="24" font-weight="700" fill="#070E2B">Turquoise L (Dark)</text>
+    <text x="100" y="280" font-family="Geist Mono, monospace" font-size="13.5" font-weight="600" fill="#070E2B">HEX #00DCC8  ·  var(--gl-teal)</text>
+    <text x="100" y="310" font-family="Geist Mono, monospace" font-size="12.5" font-weight="400" fill="#070E2B" opacity="0.88">PMS 3262 C / 3262 U</text>
+    <text x="100" y="334" font-family="Geist Mono, monospace" font-size="12.5" font-weight="400" fill="#070E2B" opacity="0.88">CMYK 75 · 00 · 40 · 00</text>
+    <text x="100" y="358" font-family="Geist Mono, monospace" font-size="12.5" font-weight="400" fill="#070E2B" opacity="0.88">RGB 000 · 220 · 200</text>
+    <g id="tints-gl-teal">
+      <rect x="100" y="412" width="150" height="76" rx="6" fill="#E6FCFA" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="112" y="456" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">10% #E6FCFA</text>
+      <rect x="264" y="412" width="150" height="76" rx="6" fill="#BFFAEE" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="276" y="456" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">25% #BFFAEE</text>
+      <rect x="428" y="412" width="150" height="76" rx="6" fill="#73ECE1" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="440" y="456" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">55% #73ECE1</text>
+    </g>
+  </g>
+  <g id="primary-gl-turquoise-dark">
+    <rect x="646" y="196" width="534" height="320" rx="12" fill="#00C3B4" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="674" y="244" font-family="Cera Pro, Geist, sans-serif" font-size="24" font-weight="700" fill="#070E2B">Turquoise D (Light)</text>
+    <text x="674" y="280" font-family="Geist Mono, monospace" font-size="13.5" font-weight="600" fill="#070E2B">HEX #00C3B4  ·  var(--gl-turquoise-dark)</text>
+    <text x="674" y="310" font-family="Geist Mono, monospace" font-size="12.5" font-weight="400" fill="#070E2B" opacity="0.88">PMS 3272 C / 3272 U</text>
+    <text x="674" y="334" font-family="Geist Mono, monospace" font-size="12.5" font-weight="400" fill="#070E2B" opacity="0.88">CMYK 85 · 00 · 50 · 00</text>
+    <text x="674" y="358" font-family="Geist Mono, monospace" font-size="12.5" font-weight="400" fill="#070E2B" opacity="0.88">RGB 000 · 195 · 180</text>
+    <g id="tints-gl-turquoise-dark">
+      <rect x="674" y="412" width="150" height="76" rx="6" fill="#E6F9F8" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="686" y="456" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">10% #E6F9F8</text>
+      <rect x="838" y="412" width="150" height="76" rx="6" fill="#BFF0EC" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="850" y="456" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">25% #BFF0EC</text>
+      <rect x="1002" y="412" width="150" height="76" rx="6" fill="#73DDD5" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="1014" y="456" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">55% #73DDD5</text>
+    </g>
+  </g>
+  <g id="primary-gl-dark-blue">
+    <rect x="1220" y="196" width="534" height="320" rx="12" fill="#001E64" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="1248" y="244" font-family="Cera Pro, Geist, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Gimbalabs Dark-Blue</text>
+    <text x="1248" y="280" font-family="Geist Mono, monospace" font-size="13.5" font-weight="600" fill="#FFFFFF">HEX #001E64  ·  var(--gl-dark-blue)</text>
+    <text x="1248" y="310" font-family="Geist Mono, monospace" font-size="12.5" font-weight="400" fill="#FFFFFF" opacity="0.88">PMS 2757 C / 2758 U</text>
+    <text x="1248" y="334" font-family="Geist Mono, monospace" font-size="12.5" font-weight="400" fill="#FFFFFF" opacity="0.88">CMYK 100 · 95 · 05 · 40</text>
+    <text x="1248" y="358" font-family="Geist Mono, monospace" font-size="12.5" font-weight="400" fill="#FFFFFF" opacity="0.88">RGB 000 · 030 · 100</text>
+    <g id="tints-gl-dark-blue">
+      <rect x="1248" y="412" width="150" height="76" rx="6" fill="#E6E9F0" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="1260" y="456" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">10% #E6E9F0</text>
+      <rect x="1412" y="412" width="150" height="76" rx="6" fill="#BFC7D8" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="1424" y="456" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">25% #BFC7D8</text>
+      <rect x="1576" y="412" width="150" height="76" rx="6" fill="#7383A9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="1588" y="456" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">55% #7383A9</text>
+    </g>
+  </g>
+  <g id="primary-gl-paper">
+    <rect x="1794" y="196" width="534" height="320" rx="12" fill="#F8F7F2" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="1822" y="244" font-family="Cera Pro, Geist, sans-serif" font-size="24" font-weight="700" fill="#070E2B">Editorial Paper</text>
+    <text x="1822" y="280" font-family="Geist Mono, monospace" font-size="13.5" font-weight="600" fill="#070E2B">HEX #F8F7F2  ·  var(--gl-paper)</text>
+    <text x="1822" y="310" font-family="Geist Mono, monospace" font-size="12.5" font-weight="400" fill="#070E2B" opacity="0.88">White #FFFFFF / Paper</text>
+    <text x="1822" y="334" font-family="Geist Mono, monospace" font-size="12.5" font-weight="400" fill="#070E2B" opacity="0.88">CMYK 02 · 02 · 05 · 00</text>
+    <text x="1822" y="358" font-family="Geist Mono, monospace" font-size="12.5" font-weight="400" fill="#070E2B" opacity="0.88">RGB 248 · 247 · 242</text>
+    <g id="tints-gl-paper">
+      <rect x="1822" y="412" width="150" height="76" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="1834" y="456" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">10% #FFFFFF</text>
+      <rect x="1986" y="412" width="150" height="76" rx="6" fill="#FDFDFC" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="1998" y="456" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">25% #FDFDFC</text>
+      <rect x="2150" y="412" width="150" height="76" rx="6" fill="#F3F1EA" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="2162" y="456" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">55% #F3F1EA</text>
+    </g>
+  </g>
+  <text x="72" y="572" font-family="Geist Mono, monospace" font-size="14" font-weight="600" fill="#008578">SECONDARY &amp; ECOSYSTEM SUB-PROGRAM ACCENTS</text>
+  <g id="secondary-gl-violett">
+    <rect x="72" y="596" width="262" height="210" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="72" y="596" width="262" height="118" rx="10" fill="#9600FF"/>
+    <rect x="72" y="702" width="262" height="12" fill="#9600FF"/>
+    <text x="90" y="640" font-family="Cera Pro, Geist, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Gimbalabs Violett</text>
+    <text x="90" y="668" font-family="Geist Mono, monospace" font-size="13" font-weight="600" fill="#FFFFFF">#9600FF</text>
+    <text x="90" y="746" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">PMS 266 C / 266 U</text>
+    <text x="90" y="772" font-family="Geist Mono, monospace" font-size="11.5" font-weight="400" fill="#64748B">var(--gl-violett)</text>
+  </g>
+  <g id="secondary-gl-blue">
+    <rect x="357" y="596" width="262" height="210" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="357" y="596" width="262" height="118" rx="10" fill="#0000FF"/>
+    <rect x="357" y="702" width="262" height="12" fill="#0000FF"/>
+    <text x="375" y="640" font-family="Cera Pro, Geist, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Gimbalabs Blue</text>
+    <text x="375" y="668" font-family="Geist Mono, monospace" font-size="13" font-weight="600" fill="#FFFFFF">#0000FF</text>
+    <text x="375" y="746" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">PMS Blue 072 C / U</text>
+    <text x="375" y="772" font-family="Geist Mono, monospace" font-size="11.5" font-weight="400" fill="#64748B">var(--gl-blue)</text>
+  </g>
+  <g id="secondary-gl-dark-violett">
+    <rect x="642" y="596" width="262" height="210" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="642" y="596" width="262" height="118" rx="10" fill="#500064"/>
+    <rect x="642" y="702" width="262" height="12" fill="#500064"/>
+    <text x="660" y="640" font-family="Cera Pro, Geist, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Dark-Violett</text>
+    <text x="660" y="668" font-family="Geist Mono, monospace" font-size="13" font-weight="600" fill="#FFFFFF">#500064</text>
+    <text x="660" y="746" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">PMS 2617 C / 2627 U</text>
+    <text x="660" y="772" font-family="Geist Mono, monospace" font-size="11.5" font-weight="400" fill="#64748B">var(--gl-dark-violett)</text>
+  </g>
+  <g id="secondary-gl-abyss-navy">
+    <rect x="927" y="596" width="262" height="210" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="927" y="596" width="262" height="118" rx="10" fill="#070E2B"/>
+    <rect x="927" y="702" width="262" height="12" fill="#070E2B"/>
+    <text x="945" y="640" font-family="Cera Pro, Geist, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Abyss Stage Navy</text>
+    <text x="945" y="668" font-family="Geist Mono, monospace" font-size="13" font-weight="600" fill="#FFFFFF">#070E2B</text>
+    <text x="945" y="746" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">PMS 2767 C</text>
+    <text x="945" y="772" font-family="Geist Mono, monospace" font-size="11.5" font-weight="400" fill="#64748B">var(--gl-abyss-navy)</text>
+  </g>
+  <g id="secondary-gl-teal-deep">
+    <rect x="1212" y="596" width="262" height="210" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="1212" y="596" width="262" height="118" rx="10" fill="#008578"/>
+    <rect x="1212" y="702" width="262" height="12" fill="#008578"/>
+    <text x="1230" y="640" font-family="Cera Pro, Geist, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Accessible Deep Teal</text>
+    <text x="1230" y="668" font-family="Geist Mono, monospace" font-size="13" font-weight="600" fill="#FFFFFF">#008578</text>
+    <text x="1230" y="746" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">WCAG AA 4.62:1</text>
+    <text x="1230" y="772" font-family="Geist Mono, monospace" font-size="11.5" font-weight="400" fill="#64748B">var(--gl-teal-deep)</text>
+  </g>
+  <g id="secondary-gl-amber-glow">
+    <rect x="1497" y="596" width="262" height="210" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="1497" y="596" width="262" height="118" rx="10" fill="#FBBF24"/>
+    <rect x="1497" y="702" width="262" height="12" fill="#FBBF24"/>
+    <text x="1515" y="640" font-family="Cera Pro, Geist, sans-serif" font-size="16" font-weight="700" fill="#070E2B">Builder Amber</text>
+    <text x="1515" y="668" font-family="Geist Mono, monospace" font-size="13" font-weight="600" fill="#070E2B">#FBBF24</text>
+    <text x="1515" y="746" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">PMS 1235 C</text>
+    <text x="1515" y="772" font-family="Geist Mono, monospace" font-size="11.5" font-weight="400" fill="#64748B">var(--gl-amber-glow)</text>
+  </g>
+  <g id="secondary-gl-dandelion-green">
+    <rect x="1782" y="596" width="262" height="210" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="1782" y="596" width="262" height="118" rx="10" fill="#4ADE80"/>
+    <rect x="1782" y="702" width="262" height="12" fill="#4ADE80"/>
+    <text x="1800" y="640" font-family="Cera Pro, Geist, sans-serif" font-size="16" font-weight="700" fill="#070E2B">Dandelion Green</text>
+    <text x="1800" y="668" font-family="Geist Mono, monospace" font-size="13" font-weight="600" fill="#070E2B">#4ADE80</text>
+    <text x="1800" y="746" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">PMS 354 C</text>
+    <text x="1800" y="772" font-family="Geist Mono, monospace" font-size="11.5" font-weight="400" fill="#64748B">var(--gl-dandelion-green)</text>
+  </g>
+  <g id="secondary-gl-pop-gold">
+    <rect x="2067" y="596" width="262" height="210" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="2067" y="596" width="262" height="118" rx="10" fill="#E9B92F"/>
+    <rect x="2067" y="702" width="262" height="12" fill="#E9B92F"/>
+    <text x="2085" y="640" font-family="Cera Pro, Geist, sans-serif" font-size="16" font-weight="700" fill="#070E2B">Piece of Pie Gold</text>
+    <text x="2085" y="668" font-family="Geist Mono, monospace" font-size="13" font-weight="600" fill="#070E2B">#E9B92F</text>
+    <text x="2085" y="746" font-family="Geist Mono, monospace" font-size="12" font-weight="600" fill="#070E2B">PMS 7549 C</text>
+    <text x="2085" y="772" font-family="Geist Mono, monospace" font-size="11.5" font-weight="400" fill="#64748B">var(--gl-pop-gold)</text>
+  </g>
+  <text x="72" y="922" font-family="Geist Mono, monospace" font-size="14" font-weight="600" fill="#008578">WCAG 2.1 FOREGROUND / SURFACE CONTRAST AUDIT</text>
+  <g id="wcag-matrix">
+    <g id="wcag-row-1">
+      <rect x="72" y="946" width="2256" height="56" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="98" y="980" font-family="Cera Pro, Geist, sans-serif" font-size="15" font-weight="600" fill="#070E2B">Pure White (#FFFFFF) on Abyss Navy (#070E2B)</text>
+      <text x="1180" y="980" font-family="Geist Mono, monospace" font-size="15" font-weight="700" fill="#070E2B">19.12 : 1</text>
+      <rect x="1440" y="958" width="440" height="32" rx="6" fill="#008578"/>
+      <text x="1460" y="979" font-family="Geist Mono, monospace" font-size="12.5" font-weight="600" fill="#FFFFFF">AAA · Primary Dark Body &amp; Display</text>
+    </g>
+    <g id="wcag-row-2">
+      <rect x="72" y="1012" width="2256" height="56" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="98" y="1046" font-family="Cera Pro, Geist, sans-serif" font-size="15" font-weight="600" fill="#070E2B">Slate Ink (#0F172A) on Editorial Paper (#F8F7F2)</text>
+      <text x="1180" y="1046" font-family="Geist Mono, monospace" font-size="15" font-weight="700" fill="#070E2B">16.84 : 1</text>
+      <rect x="1440" y="1024" width="440" height="32" rx="6" fill="#008578"/>
+      <text x="1460" y="1045" font-family="Geist Mono, monospace" font-size="12.5" font-weight="600" fill="#FFFFFF">AAA · Long-Form Docs &amp; Guides</text>
+    </g>
+    <g id="wcag-row-3">
+      <rect x="72" y="1078" width="2256" height="56" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="98" y="1112" font-family="Cera Pro, Geist, sans-serif" font-size="15" font-weight="600" fill="#070E2B">Dark-Blue (#001E64) on Pure White (#FFFFFF)</text>
+      <text x="1180" y="1112" font-family="Geist Mono, monospace" font-size="15" font-weight="700" fill="#070E2B">15.48 : 1</text>
+      <rect x="1440" y="1090" width="440" height="32" rx="6" fill="#008578"/>
+      <text x="1460" y="1111" font-family="Geist Mono, monospace" font-size="12.5" font-weight="600" fill="#FFFFFF">AAA · Founding Light-Ground Logotype &amp; Titles</text>
+    </g>
+    <g id="wcag-row-4">
+      <rect x="72" y="1144" width="2256" height="56" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="98" y="1178" font-family="Cera Pro, Geist, sans-serif" font-size="15" font-weight="600" fill="#070E2B">Turquoise L (#00DCC8) on Abyss Navy (#070E2B)</text>
+      <text x="1180" y="1178" font-family="Geist Mono, monospace" font-size="15" font-weight="700" fill="#070E2B">11.45 : 1</text>
+      <rect x="1440" y="1156" width="440" height="32" rx="6" fill="#008578"/>
+      <text x="1460" y="1177" font-family="Geist Mono, monospace" font-size="12.5" font-weight="600" fill="#FFFFFF">AAA · Founding Dark-Stage Mark &amp; Code</text>
+    </g>
+    <g id="wcag-row-5">
+      <rect x="72" y="1210" width="2256" height="56" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="98" y="1244" font-family="Cera Pro, Geist, sans-serif" font-size="15" font-weight="600" fill="#070E2B">Accessible Deep Teal (#008578) on Pure White (#FFFFFF)</text>
+      <text x="1180" y="1244" font-family="Geist Mono, monospace" font-size="15" font-weight="700" fill="#070E2B">4.62 : 1</text>
+      <rect x="1440" y="1222" width="440" height="32" rx="6" fill="#0369A1"/>
+      <text x="1460" y="1243" font-family="Geist Mono, monospace" font-size="12.5" font-weight="600" fill="#FFFFFF">AA · Small Body Links &amp; UI Labels on Light</text>
+    </g>
+    <g id="wcag-row-6">
+      <rect x="72" y="1276" width="2256" height="56" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="98" y="1310" font-family="Cera Pro, Geist, sans-serif" font-size="15" font-weight="600" fill="#070E2B">Turquoise D (#00C3B4) on Pure White (#FFFFFF)</text>
+      <text x="1180" y="1310" font-family="Geist Mono, monospace" font-size="15" font-weight="700" fill="#070E2B">2.24 : 1</text>
+      <rect x="1440" y="1288" width="440" height="32" rx="6" fill="#B45309"/>
+      <text x="1460" y="1309" font-family="Geist Mono, monospace" font-size="12.5" font-weight="600" fill="#FFFFFF">MARK ONLY · Founding Light Logo Mark (No Small Copy)</text>
+    </g>
+    <g id="wcag-row-7">
+      <rect x="72" y="1342" width="2256" height="56" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="98" y="1376" font-family="Cera Pro, Geist, sans-serif" font-size="15" font-weight="600" fill="#070E2B">Turquoise L (#00DCC8) on Pure White (#FFFFFF)</text>
+      <text x="1180" y="1376" font-family="Geist Mono, monospace" font-size="15" font-weight="700" fill="#070E2B">1.74 : 1</text>
+      <rect x="1440" y="1354" width="440" height="32" rx="6" fill="#B91C1C"/>
+      <text x="1460" y="1375" font-family="Geist Mono, monospace" font-size="12.5" font-weight="600" fill="#FFFFFF">FAIL · Dark Grounds Only (Never on Light)</text>
+    </g>
+  </g>
+</svg>

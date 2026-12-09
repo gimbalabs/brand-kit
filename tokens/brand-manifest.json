@@ -1,0 +1,79 @@
+{
+  "$schema": "https://gimbalabs.com/schemas/brand-manifest.v1.json",
+  "brandName": "Gimbalabs",
+  "wordmarkText": "gimbalabs",
+  "retiredSpellings": ["GimbaLabs", "Gimba Labs", "Gimbal Labs"],
+  "primaryDriver": "To provide open, replicable safe spaces to learn, to explore, and to empower individuals and organizations anywhere so that we can solve meaningful problems.",
+  "scope": {
+    "purpose": "Documents Gimbalabs' existing 2021-2026 visual identity and adds practical open tooling without redesigning the core brand.",
+    "websiteSyncSeparation": "Brand Kit deliverables (guides, tokens, vectors, templates) remain independent from the concurrent gimbalabs.com website update, while exposing machine-readable tokens/docs for gimbalabs.com to consume as source of truth."
+  },
+  "provenance": {
+    "existingBrandStandard": [
+      "Primary 24-vertex Hexagon g mark & outlined Cera Pro logotype (Basicelements_Color_Logo+Logotype_210411)",
+      "Primary colours: turquoise L (#00DCC8), turquoise D (#00C3B4), dark-blue (#001E64), white (#FFFFFF)",
+      "Secondary colours & gradients: violett (#9600FF), blue (#0000FF), dark-violett (#500064), Spectrum & Nocturnal gradients",
+      "60-degree honeycomb lattice alignment locked to the g mark geometry",
+      "Primary Driver & Core Programs (Open Spaces, Project-Based Learning, Dandelion, Piece of Pie)"
+    ],
+    "season7Additions": [
+      "Accessible Deep Teal (#007A6E) passing WCAG 2.1 AA on both #FFFFFF (5.24:1) and Editorial Paper #F8F7F2 (4.88:1)",
+      "Abyss Navy (#070E2B) and Editorial Paper (#F8F7F2) standardized web surface tokens",
+      "Geist & Geist Mono (SIL OFL 1.1) open-licensed companion typography alongside Cera Pro",
+      "Phosphor Icons (MIT, phosphoricons.com) Regular & Duotone icon selection across brand colourways",
+      "Machine-readable W3C tokens (tokens.json), CSS variables (tokens.css), Tailwind preset, and Markdown guidelines (docs/BRAND_GUIDELINES.md)",
+      "Endorsement Badges, Animated Logo Suite (5 universal formats), PowerPoint templates, and Open Spaces media templates"
+    ]
+  },
+  "fontLicensing": {
+    "ceraPro": {
+      "role": "Default primary brand & display typeface",
+      "license": "TypeMates Desktop + Web Licence (v3.0)",
+      "status": "EULA located; original invoice needed to confirm licensee, desktop seat count, and monthly pageview allowance",
+      "bundledInPublicKit": false
+    },
+    "geistAndGeistMono": {
+      "role": "Open-licensed UI/body & technical monospace companions",
+      "license": "SIL Open Font License 1.1 (applies strictly to Geist & Geist Mono)",
+      "bundledInPublicKit": true,
+      "paths": ["fonts/Geist/", "fonts/GeistMono/"]
+    }
+  },
+  "organizations": {
+    "coreProgramsAndPublications": [
+      { "name": "Open Spaces", "role": "Weekly participatory community & governance sessions" },
+      { "name": "Project-Based Learning (Plutus / Aiken PBL)", "role": "Hands-on Cardano developer education curriculum" },
+      { "name": "Dandelion", "role": "Community-operated decentralized Cardano API & node initiative" },
+      { "name": "Piece of Pie", "role": "Community hackathon & yearbook publication" }
+    ],
+    "originatedIndependentPlatforms": [
+      { "name": "Andamio", "role": "Originated from Gimbalabs PBL work; now operates independently as a learning & contribution platform" }
+    ],
+    "independentEcosystemPartners": [
+      { "name": "Mesh (MeshJS)", "role": "Independent open-source Cardano TypeScript SDK & community collaborator (not a Gimbalabs subsidiary or spin-out)" }
+    ]
+  },
+  "assets": {
+    "tokensCss": "tokens/tokens.css",
+    "tokensJson": "tokens/tokens.json",
+    "tailwindPreset": "tokens/tailwind.preset.js",
+    "markdownGuidelines": "docs/BRAND_GUIDELINES.md",
+    "decisionsRecord": "docs/DECISIONS.md",
+    "brandGuidePdf": "guide/Gimbalabs-Brand-Guide.pdf",
+    "cheatSheetPdf": "guide/Gimbalabs-Cheat-Sheet.pdf",
+    "logos": {
+      "horizontalDarkBg": "logos/horizontal/svg/dark-bg.svg",
+      "horizontalLightBg": "logos/horizontal/svg/light-bg.svg",
+      "horizontalLightAA": "logos/horizontal/svg/light-aa.svg",
+      "stackedDarkBg": "logos/stacked/svg/dark-bg.svg",
+      "stackedLightBg": "logos/stacked/svg/light-bg.svg",
+      "markTeal": "logos/marks/svg/teal.svg",
+      "markTealDark": "logos/marks/svg/teal-dark.svg",
+      "markDeepTealAA": "logos/marks/svg/deep-teal.svg"
+    },
+    "badges": {
+      "endorsementDark": "badges/endorsement/svg/dark.svg",
+      "endorsementLight": "badges/endorsement/svg/light.svg"
+    }
+  }
+}
